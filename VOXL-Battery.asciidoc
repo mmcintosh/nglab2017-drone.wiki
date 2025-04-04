@@ -1,21 +1,6 @@
 Information on the batteries in use at present on the drone.
 
-px4-listener sensor_accel
-
-TOPIC: sensor_accel
- sensor_accel
-    timestamp: 5754669673 (1229.769043 seconds ago)
-    timestamp_sample: 5754669478 (195 us before timestamp)
-    device_id: 2490378 (Type: 0x26, SPI:1 (0x00))
-    x: -0.66978
-    y: 0.68253
-    z: -9.62906
-    temperature: 40.99638
-    error_count: 1
-    clip_counter: [0, 0, 0]
-    samples: 10
-
-voxl2:~$ px4-listener battery_status
+px4-listener battery_status
 
 TOPIC: battery_status
  battery_status
