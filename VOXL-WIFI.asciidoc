@@ -1,0 +1,7 @@
+
+
+Board presently in use
+M0141
+VOXL 2 USB-A Breakout Board + UART/I2C/SPI 
+
+image::https://docs.modalai.com/images/voxl-developer-bootcamp/voxl2-m0141-wifi.jpg[wifi image]
