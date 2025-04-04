@@ -1,0 +1,61 @@
+Information on the batteries in use at present on the drone.
+
+px4-listener sensor_accel
+
+TOPIC: sensor_accel
+ sensor_accel
+    timestamp: 5754669673 (1229.769043 seconds ago)
+    timestamp_sample: 5754669478 (195 us before timestamp)
+    device_id: 2490378 (Type: 0x26, SPI:1 (0x00))
+    x: -0.66978
+    y: 0.68253
+    z: -9.62906
+    temperature: 40.99638
+    error_count: 1
+    clip_counter: [0, 0, 0]
+    samples: 10
+
+voxl2:~$ px4-listener battery_status
+
+TOPIC: battery_status
+ battery_status
+    timestamp: 7099175465 (0.047557 seconds ago)
+    voltage_v: 12.28625
+    voltage_filtered_v: 12.28647
+    current_a: 0.48889
+    current_filtered_a: 0.48560
+    current_average_a: 15.00000
+    discharged_mah: 875.29626
+    remaining: 0.81377
+    scale: 1.01295
+    time_remaining_s: 917.92883
+    temperature: nan
+    voltage_cell_v: [0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000, 0.00000]
+    max_cell_voltage_delta: 0.00000
+    custom_faults: 0
+    average_power: 0.00000
+    available_energy: 0.00000
+    full_charge_capacity_wh: 0.00000
+    remaining_capacity_wh: 0.00000
+    design_capacity: 0.00000
+    nominal_voltage: 0.00000
+    capacity: 4700
+    cycle_count: 0
+    average_time_to_empty: 0
+    serial_number: 0
+    manufacture_date: 0
+    state_of_health: 0
+    max_error: 0
+    interface_error: 0
+    faults: 0
+    average_time_to_full: 0
+    over_discharge_count: 0
+    connected: True
+    cell_count: 3
+    source: 0
+    priority: 0
+    id: 1
+    is_powering_off: False
+    is_required: False
+    warning: 0
+    mode: 0
