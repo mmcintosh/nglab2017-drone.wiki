@@ -1,0 +1,44 @@
+VOXL has a number of internal sensor and external sensors here they will be listed and added to over time.
+
+Types of sensors and related commands to view the data:
+
+px4-listener sensor_baro
+
+TOPIC: sensor_baro
+ sensor_baro
+    timestamp: 6661583998 (0.074302 seconds ago)
+    timestamp_sample: 6661582917 (1081 us before timestamp)
+    device_id: 12018473 (Type: 0xB7, I2C:5 (0x63))
+    pressure: 102006.39062
+    temperature: 41.14349
+    error_count: 0
+
+px4-listener sensor_gyro
+
+TOPIC: sensor_gyro
+ sensor_gyro
+    timestamp: 5775829259 (943.894165 seconds ago)
+    timestamp_sample: 5775829067 (192 us before timestamp)
+    device_id: 2490378 (Type: 0x26, SPI:1 (0x00))
+    x: 0.02701
+    y: 0.01166
+    z: 0.00472
+    temperature: 40.97222
+    error_count: 1
+    clip_counter: [0, 0, 0]
+    samples: 10
+
+px4-listener sensor_accel
+
+TOPIC: sensor_accel
+ sensor_accel
+    timestamp: 5754669673 (1229.769043 seconds ago)
+    timestamp_sample: 5754669478 (195 us before timestamp)
+    device_id: 2490378 (Type: 0x26, SPI:1 (0x00))
+    x: -0.66978
+    y: 0.68253
+    z: -9.62906
+    temperature: 40.99638
+    error_count: 1
+    clip_counter: [0, 0, 0]
+    samples: 10
