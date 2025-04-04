@@ -2,6 +2,8 @@ VOXL has a number of internal sensor and external sensors here they will be list
 
 Types of sensors and related commands to view the data:
 
+ONBOARD Sensors
+
 px4-listener sensor_baro
 
 TOPIC: sensor_baro
@@ -42,3 +44,19 @@ TOPIC: sensor_accel
     error_count: 1
     clip_counter: [0, 0, 0]
     samples: 10
+
+
+OFFBOARD Sensors
+
+px4-listener sensor_mag
+
+TOPIC: sensor_mag
+ sensor_mag
+    timestamp: 7406010365 (0.008048 seconds ago)
+    timestamp_sample: 7406009889 (476 us before timestamp)
+    device_id: 527625 (Type: 0x08, I2C:1 (0x0D))
+    x: -0.00100
+    y: 0.00350
+    z: -0.00100
+    temperature: nan
+    error_count: 0
