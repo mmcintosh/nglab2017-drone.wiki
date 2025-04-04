@@ -13,6 +13,12 @@ Labphone hotspot password = pouletgras
 voxl-my-ip
 wlan0: 10.51.246.231
 
+Wifi mode:
+voxl-wifi getmode
+Wifi is currently set up as follows:
+	Current mode: station
+	Current ssid: labphone
+
 voxl-wifi
 
 Wifi is currently set up as follows:
