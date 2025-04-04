@@ -1,0 +1,4 @@
+SSH access via wifi
+
+ssh root@10.51.246.231
+password = oelinux123   ---> (this is the factory set password we have left it at default for now)
