@@ -1,0 +1,4 @@
+Drone on USB
+Command# lsusb
+result expected:
+Bus 001 Device 013: ID 05c6:901d Qualcomm, Inc. KONA-QRD _SN:5AB31C0B
