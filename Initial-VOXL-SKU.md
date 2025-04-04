@@ -1,3 +1,5 @@
+**Initial SKU configuraton**
+
 voxl-inspect-sku
 
 family code:   MRB-D0006 (sentinel)
@@ -38,3 +40,37 @@ print-camera-configs
 25 - dual ar0144
 31 - D0013 COAX dual ar0144 tracking
 32 - D0008 triple ov9782 rotated
+
+
+voxl-print-family-table
+MRB-D0014 starling-2
+MRB-D0012 starling-2-max
+MRB-D0005 starling
+MRB-D0011 px4-autonomy-dev-kit
+MRB-D0006 sentinel
+MRB-D0008 fpv
+MRB-D0010 D0010
+MRB-D0013 stinger
+MRB-D0015 D0015
+MRB-D0001 m500
+MCM-C0001 voxlcam
+MRB-D0003 seeker
+MRB-D0004 rb5-flight
+MDK-F0001 flight-deck
+MDK-F0002 voxl-deck
+MDK-F0006 voxl2-flight-deck
+TF-M0054 voxl2-test-fixture
+TF-M0104 voxl2-mini-test-fixture
+MCCA-M0054 voxl2-board-only
+MCCA-M0104 voxl2-mini-board-only
+MVX-T0001 MVX-T0001
+MVX-R0001 MVX-R0001
+
+voxl-print-board-table
+1 - voxl1
+2 - voxl-flight
+3 - rb5
+4 - voxl2
+5 - flight-core-v2
+6 - voxl2-mini
+7 - voxl2-mini-vrx
