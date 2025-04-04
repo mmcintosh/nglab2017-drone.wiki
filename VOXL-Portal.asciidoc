@@ -1,0 +1,10 @@
+VOXL Portal
+
+The portal is service is turned on and should be turned off once moved out of development:
+
+voxl-portal              |    0.7.2  |  Enabled  |   Running
+
+Portal is reached @
+
+http://10.51.246.231
+
