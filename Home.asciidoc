@@ -2,6 +2,3 @@ Welcome to the nglab2017-drone wiki!
 
 
 This is the landing age for the NG Lab Drone project:
-
-
-
