@@ -4,7 +4,7 @@ Magnetometer
 
 
 
-| Column 1 | Column 2 |
+|  Word  | Definition |
 |----------|----------|
 | Row 1    | Data 1   |
 | Row 2    | Data 2   |
@@ -21,7 +21,7 @@ Magnetometer
 |       Header     |
 |------------------|
 |       GPS        |
-|   Magnetometer   |
+|   Magnetometer   | 
 |     Camera       |
 | Row 4     |
 | Row 5     |
